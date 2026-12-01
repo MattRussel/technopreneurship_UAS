@@ -57,21 +57,12 @@
   margin-bottom: 2rem;
 }
 
-.auth-card__logo {
-  width: 56px;
-  height: 56px;
-  background: linear-gradient(135deg, var(--primary), var(--primary-light));
-  border-radius: var(--radius);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 1rem;
-  box-shadow: 0 4px 16px rgba(27, 42, 74, 0.2);
-}
-
-.auth-card__logo svg {
-  color: var(--text-white);
-  font-size: 1.6rem;
+.auth-card__logo-img {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 0.75rem;
+  display: block;
 }
 
 .auth-card__brand-name {

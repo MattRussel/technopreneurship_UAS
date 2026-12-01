@@ -70,7 +70,7 @@ function Layout({ children }) {
             {sidebarOpen ? <HiX size={24} /> : <HiMenu size={24} />}
           </button>
           <NavLink to="/dashboard" className="header-logo">
-            <div className="logo-icon">P</div>
+            <img src="/logo no text.png" alt="SmartPark Mall" className="logo-img" />
             <span className="logo-text">SmartPark Mall</span>
           </NavLink>
         </div>

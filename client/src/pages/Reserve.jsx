@@ -21,9 +21,14 @@ const DURATIONS = [
   { value: 8, label: 'Full Day (8 Hours)' },
 ];
 
+const RATE_PER_HOUR = 10000;
+
 function calculateCost(hours) {
-  if (hours <= 2) return 0;
-  return (hours - 2) * 2;
+  return hours * RATE_PER_HOUR;
+}
+
+function formatRupiah(amount) {
+  return `Rp ${Number(amount || 0).toLocaleString('id-ID')}`;
 }
 
 const steps = ['Select Floor', 'Select Slot', 'Details', 'Confirm'];
@@ -237,7 +242,7 @@ export default function Reserve() {
               </div>
               <div className="ticket-row">
                 <span>Cost</span>
-                <strong>{reservationResult.cost === 0 ? 'Free' : `$${reservationResult.cost}`}</strong>
+                <strong>{reservationResult.cost === 0 ? 'Free' : formatRupiah(reservationResult.cost)}</strong>
               </div>
             </div>
           </div>
@@ -412,8 +417,8 @@ export default function Reserve() {
                   </select>
                 </div>
                 <div className="cost-display">
-                  <span>Estimated Cost</span>
-                  <strong>{cost === 0 ? 'Free (first 2 hours)' : `$${cost}.00`}</strong>
+                  <span>Estimated Cost (Rp 10.000/hour)</span>
+                  <strong>{cost === 0 ? 'Free' : formatRupiah(cost)}</strong>
                 </div>
               </div>
             </div>
@@ -450,7 +455,7 @@ export default function Reserve() {
                 </div>
                 <div className="confirm-row confirm-row--total">
                   <span>Total Cost</span>
-                  <strong>{cost === 0 ? 'Free' : `$${cost}.00`}</strong>
+                  <strong>{cost === 0 ? 'Free' : formatRupiah(cost)}</strong>
                 </div>
               </div>
             </div>

@@ -320,7 +320,7 @@ export default function MyReservations() {
                     <span className="res-card__code">Code: {res.code}</span>
                   </div>
                   <div className="res-card__cost">
-                    {res.cost === 0 ? 'Free' : `$${res.cost}`}
+                    {res.cost === 0 ? 'Free' : `Rp ${Number(res.cost || 0).toLocaleString('id-ID')}`}
                   </div>
                 </div>
 

@@ -46,17 +46,12 @@
   text-decoration: none;
 }
 
-.logo-icon {
+.logo-img {
   width: 36px;
   height: 36px;
-  background: rgba(255, 255, 255, 0.15);
   border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 800;
-  font-size: 1.125rem;
-  color: var(--text-white);
+  object-fit: contain;
+  display: block;
 }
 
 .logo-text {

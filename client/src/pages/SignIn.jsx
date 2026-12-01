@@ -101,12 +101,11 @@ const SignIn = () => {
       >
         {/* Brand */}
         <div className="auth-card__brand">
-          <div className="auth-card__logo">
-            <FaCar />
-          </div>
-          <h1 className="auth-card__brand-name">
-            Smart<span>Park</span>
-          </h1>
+          <img
+            src="/logo.png"
+            alt="SmartPark Mall"
+            className="auth-card__logo-img"
+          />
           <p className="auth-card__subtitle">Sign in to your account</p>
         </div>
 
